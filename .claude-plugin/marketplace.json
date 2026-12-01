@@ -1,0 +1,6 @@
+{
+  "name": "pc-monitor",
+  "owner": { "name": "c1767712962-wq" },
+  "description": "pc-monitor：Claude Code 输入框上方的本机状态条（Windows）",
+  "plugins": [{ "name": "pc-monitor", "source": "./" }]
+}

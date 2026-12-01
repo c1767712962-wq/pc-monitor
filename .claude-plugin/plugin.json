@@ -1,0 +1,23 @@
+{
+  "name": "pc-monitor",
+  "version": "0.3.0",
+  "description": "输入框上方一行迷你进度条：CPU 占用/温度/降频、内存、显卡占用/功耗/温度/显存、网速；可选 C 盘剩余、距上次蓝屏",
+  "author": { "name": "c1767712962-wq" },
+  "license": "MIT",
+  "repository": "https://github.com/c1767712962-wq/pc-monitor",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "showDisk": {
+      "type": "boolean",
+      "title": "显示 C 盘剩余空间",
+      "description": "在横条上显示 C 盘剩余空间，低于 50G 变黄",
+      "default": false
+    },
+    "showBsod": {
+      "type": "boolean",
+      "title": "显示距上次蓝屏",
+      "description": "每 10 分钟读一次系统日志里的蓝屏记录（WER 1001），24 小时内蓝过屏显示红色",
+      "default": false
+    }
+  }
+}
